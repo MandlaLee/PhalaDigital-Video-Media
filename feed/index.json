@@ -1434,6 +1434,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0108",
+      "filename": "PVF-0108_pd-0812.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-11/PVF-0108_pd-0812.mp4",
+      "generated_at": "2026-11-29T05:03:11.442857+02:00",
+      "caption": "HELP VISITORS UNDERSTAND APP FOUNDERS. — PUT CLARITY FIRST. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0812",
+      "prompt_sha256": "b65d7a68221e1f8a41e3116e1a0e3c932ac661cf32cf2e50f3bb536e0a5d8df7",
+      "treatment": "retro-future",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
