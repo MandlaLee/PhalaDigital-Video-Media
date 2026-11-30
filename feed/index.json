@@ -1734,6 +1734,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0129",
+      "filename": "PVF-0129_pd-0589.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-11/PVF-0129_pd-0589.mp4",
+      "generated_at": "2026-11-30T04:04:12.199379+02:00",
+      "caption": "HELP VISITORS UNDERSTAND HEALTH PRACTICES. — PUT CLARITY FIRST. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0589",
+      "prompt_sha256": "01762f815ff2fa35dc834deb1fc1965e84a5371592136dc9f4837344fb2d48b1",
+      "treatment": "paper-cut",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
