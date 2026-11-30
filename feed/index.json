@@ -1974,6 +1974,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0146",
+      "filename": "PVF-0146_pd-0218.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0146_pd-0218.mp4",
+      "generated_at": "2026-12-01T00:06:39.521247+02:00",
+      "caption": "WHAT COULD YOUR BUILDING CONTRACTORS LOOK LIKE ONLINE? — SEE THE POSSIBILITIES. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0218",
+      "prompt_sha256": "8add5d9e4a682a361ce90c0f0a31e55c6bd785af1cef046bd7d21f28ec06fac1",
+      "treatment": "comic-panels",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
