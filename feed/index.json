@@ -1929,6 +1929,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0142",
+      "filename": "PVF-0142_pd-0070.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-11/PVF-0142_pd-0070.mp4",
+      "generated_at": "2026-11-30T20:02:32.112392+02:00",
+      "caption": "MAKE MAKEUP ARTISTS LOOK LIKE ONE BRAND. — MAKE THE LOOK CONSISTENT. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0070",
+      "prompt_sha256": "c0de665eca16e6af52d60b2299c79aa9e9a5a6c14bca8350912ad9e2073df859",
+      "treatment": "kinetic-subtitles",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
