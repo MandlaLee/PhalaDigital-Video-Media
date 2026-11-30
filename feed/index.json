@@ -1794,6 +1794,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0133",
+      "filename": "PVF-0133_pd-0737.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-11/PVF-0133_pd-0737.mp4",
+      "generated_at": "2026-11-30T10:50:43.411389+02:00",
+      "caption": "LET THE PRODUCT BRAND DO THE TALKING. — LET YOUR WORK SPEAK. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0737",
+      "prompt_sha256": "dddfe21722cc30378a2eef4371c45b1c5a05c2b42bf7de2ea53cd4a5fd2d45ac",
+      "treatment": "data-without-fake-stats",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
