@@ -2154,6 +2154,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0160",
+      "filename": "PVF-0160_pd-0736.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0160_pd-0736.mp4",
+      "generated_at": "2026-12-01T14:05:35.516758+02:00",
+      "caption": "WHAT COULD YOUR BEAUTY PRODUCT BRANDS LOOK LIKE ONLINE? — SEE THE POSSIBILITIES. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0736",
+      "prompt_sha256": "bd45125b541d9f2d0b2cda28d4a3c36bf5f8f1221ef83c279a44f838582e2931",
+      "treatment": "stopmotion-blocks",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
