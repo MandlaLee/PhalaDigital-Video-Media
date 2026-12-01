@@ -2139,6 +2139,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0159",
+      "filename": "PVF-0159_pd-0699.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0159_pd-0699.mp4",
+      "generated_at": "2026-12-01T13:03:45.021542+02:00",
+      "caption": "FURNITURE MAKERS — MAKE EVERY DETAIL COUNT. — MAKE EVERY DETAIL COUNT. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0699",
+      "prompt_sha256": "05d775e2152e786b8881d16cc1104cace23c0c32961baa533f7feea5adcc073f",
+      "treatment": "quiet-luxury",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
