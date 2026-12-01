@@ -2079,6 +2079,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0153",
+      "filename": "PVF-0153_pd-0477.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0153_pd-0477.mp4",
+      "generated_at": "2026-12-01T07:02:37.051576+02:00",
+      "caption": "INTRODUCE CHURCH COMMUNITIES WITH INTENTION. — INTRODUCE IT BETTER. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0477",
+      "prompt_sha256": "ceecebda387d73f1c1a8b3534c7d0531e6b2ba1f749386e34eab3f2145633a18",
+      "treatment": "data-without-fake-stats",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
