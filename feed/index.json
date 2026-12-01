@@ -2199,6 +2199,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0163",
+      "filename": "PVF-0163_pd-0847.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0163_pd-0847.mp4",
+      "generated_at": "2026-12-01T17:03:25.971822+02:00",
+      "caption": "WHY SHOULD MARKETPLACE IDEAS LOOK ORDINARY ONLINE? — BUILD THE FIRST IMPRESSION. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0847",
+      "prompt_sha256": "56b7b95456a4261438b7158513617ad526fc6ecdffd0df2c2acb8fe2be1e04cb",
+      "treatment": "blueprint-build",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
