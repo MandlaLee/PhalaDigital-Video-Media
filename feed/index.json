@@ -2439,6 +2439,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0179",
+      "filename": "PVF-0179_pd-0439.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0179_pd-0439.mp4",
+      "generated_at": "2026-12-02T12:04:41.272704+02:00",
+      "caption": "A POST IS NOT A HOME FOR MUSICIANS. — BUILD BEYOND THE FEED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0439",
+      "prompt_sha256": "822be380625d0bcbc23fcae7a0f2b529fb3e7c9beb54fbdc44cef034f55d3c68",
+      "treatment": "quiet-luxury",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
