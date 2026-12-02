@@ -2529,6 +2529,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0185",
+      "filename": "PVF-0185_pd-0661.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0185_pd-0661.mp4",
+      "generated_at": "2026-12-02T19:05:38.315105+02:00",
+      "caption": "HELP VISITORS UNDERSTAND FLORISTS. — PUT CLARITY FIRST. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0661",
+      "prompt_sha256": "2f5fe6f34ba83359ddfe113a55dcfff7620b6991ecee4365fea54f4e1e4adc77",
+      "treatment": "swiss-grid",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
