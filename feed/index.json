@@ -2499,6 +2499,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0183",
+      "filename": "PVF-0183_pd-0587.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0183_pd-0587.mp4",
+      "generated_at": "2026-12-02T17:05:50.812779+02:00",
+      "caption": "HEALTH PRACTICES — MAKE IT FEEL ORGANISED. — MAKE IT FEEL ORGANISED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0587",
+      "prompt_sha256": "e48fd0bacd4b1b5443f66187c1457f5ae844e0674b5331128fa5ec1546189137",
+      "treatment": "blueprint-build",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
