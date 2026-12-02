@@ -2514,6 +2514,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0184",
+      "filename": "PVF-0184_pd-0624.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0184_pd-0624.mp4",
+      "generated_at": "2026-12-02T18:04:36.495640+02:00",
+      "caption": "WHY SHOULD DANCE STUDIOS LOOK ORDINARY ONLINE? — BUILD THE FIRST IMPRESSION. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0624",
+      "prompt_sha256": "ff3fb3eeb817f570f80f7a14e99600359141f5aa6bdaa424314477831dfd5eea",
+      "treatment": "cream-editorial",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
