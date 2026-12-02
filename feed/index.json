@@ -2409,6 +2409,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0177",
+      "filename": "PVF-0177_pd-0365.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0177_pd-0365.mp4",
+      "generated_at": "2026-12-02T10:03:32.965922+02:00",
+      "caption": "MAKE GARDEN SERVICES LOOK LIKE ONE BRAND. — MAKE THE LOOK CONSISTENT. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0365",
+      "prompt_sha256": "b7fb3115aebe43dd5e460ee1fbd84e70d34838811c61c0e787734a782656839a",
+      "treatment": "mobile-pov",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
