@@ -2799,6 +2799,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0205",
+      "filename": "PVF-0205_pd-0401.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0205_pd-0401.mp4",
+      "generated_at": "2026-12-03T21:04:10.045826+02:00",
+      "caption": "WHY SHOULD VIDEOGRAPHERS LOOK ORDINARY ONLINE? — BUILD THE FIRST IMPRESSION. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0401",
+      "prompt_sha256": "518669ec16c73abb5094825976c065ed8247fae740acf946f3c6ac5ff206a073",
+      "treatment": "swiss-grid",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
