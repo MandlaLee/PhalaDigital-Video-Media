@@ -802,6 +802,19 @@
         "facebook"
       ],
       "status": "scheduled"
+    },
+    {
+      "video_id": "PVF-0073",
+      "prompt_id": "PD-0517",
+      "prompt_sha256": "ca33ae298a619591e3bc61ee452c45817399d5d1903d9ef73c17be8a5b55b401",
+      "metricool_post_id": "453802688",
+      "scheduled_for": "2026-12-04T11:29:00+02:00",
+      "providers": [
+        "tiktok",
+        "instagram",
+        "facebook"
+      ],
+      "status": "scheduled"
     }
   ]
 }
