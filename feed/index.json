@@ -3009,6 +3009,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0219",
+      "filename": "PVF-0219_pd-0919.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0219_pd-0919.mp4",
+      "generated_at": "2026-12-05T22:03:57.035538+02:00",
+      "caption": "LOCAL SERVICE APPS — DESIGN THE NEXT CLICK. — DESIGN THE NEXT CLICK. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0919",
+      "prompt_sha256": "6678ce61aeaca5fcf37eee75d8c133d4964c78ed88e01ea04c0a9001a90b7b87",
+      "treatment": "quiet-luxury",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
