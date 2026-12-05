@@ -2919,6 +2919,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0213",
+      "filename": "PVF-0213_pd-0697.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0213_pd-0697.mp4",
+      "generated_at": "2026-12-05T07:02:39.376694+02:00",
+      "caption": "GIVE YOUR PIECES MORE THAN A LOGO. — BUILD A FULLER PRESENCE. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0697",
+      "prompt_sha256": "b46cc3bf67df9fcc59b29e1df4aa4f236747961812cd8b6dac3d21d7653b8b6e",
+      "treatment": "data-without-fake-stats",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
