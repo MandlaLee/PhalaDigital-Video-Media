@@ -3054,6 +3054,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0222",
+      "filename": "PVF-0222_pd-0030.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0222_pd-0030.mp4",
+      "generated_at": "2026-12-06T01:04:34.290746+02:00",
+      "caption": "BARBERSHOPS — MAKE EVERY DETAIL COUNT. — MAKE EVERY DETAIL COUNT. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0030",
+      "prompt_sha256": "2f3af545292e8ddce9253cb7c90ec11177806cb21f51822a61fa5d7f6ba1ab8f",
+      "treatment": "kinetic-subtitles",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
