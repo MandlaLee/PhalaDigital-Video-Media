@@ -3084,6 +3084,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0225",
+      "filename": "PVF-0225_pd-0141.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0225_pd-0141.mp4",
+      "generated_at": "2026-12-06T04:05:03.286510+02:00",
+      "caption": "GUESTHOUSES — MAKE IT FEEL ORGANISED. — MAKE IT FEEL ORGANISED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0141",
+      "prompt_sha256": "a3a7b6a7901b2ec699e91d72232df13fc01ad4257a713a4b0d1003b1325d5d02",
+      "treatment": "swiss-grid",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
