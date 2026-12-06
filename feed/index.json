@@ -3099,6 +3099,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0226",
+      "filename": "PVF-0226_pd-0178.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0226_pd-0178.mp4",
+      "generated_at": "2026-12-06T05:04:42.303725+02:00",
+      "caption": "TOUR GUIDES — DESIGN THE NEXT CLICK. — DESIGN THE NEXT CLICK. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0178",
+      "prompt_sha256": "5bee849a63d28712184d2c0fe2402ead423b1d6f32a7fb4e9618b089e7e4b289",
+      "treatment": "comic-panels",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
