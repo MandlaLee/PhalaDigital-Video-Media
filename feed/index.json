@@ -3429,6 +3429,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0249",
+      "filename": "PVF-0249_pd-0029.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0249_pd-0029.mp4",
+      "generated_at": "2026-12-08T01:02:34.040651+02:00",
+      "caption": "HELP PEOPLE EXPLORE THE BARBERSHOP. — MAKE EXPLORING SIMPLE. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0029",
+      "prompt_sha256": "c09a1c9e49307a0234d4a053faa22eced70855bc0e60aa336c8758ebc3781fe5",
+      "treatment": "paper-cut",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
