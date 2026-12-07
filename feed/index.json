@@ -3279,6 +3279,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0239",
+      "filename": "PVF-0239_pd-0659.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0239_pd-0659.mp4",
+      "generated_at": "2026-12-07T13:03:43.225566+02:00",
+      "caption": "MAKE IT EASIER TO REACH SMALL FARMS. — MAKE THE NEXT STEP CLEAR. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0659",
+      "prompt_sha256": "380d0b29da2d62babc121a68b83ae6acdba394d1bc464364a63d1edc9de20d5b",
+      "treatment": "quiet-luxury",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
