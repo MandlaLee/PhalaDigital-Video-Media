@@ -3264,6 +3264,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0238",
+      "filename": "PVF-0238_pd-0622.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0238_pd-0622.mp4",
+      "generated_at": "2026-12-07T06:02:55.887610+02:00",
+      "caption": "CAN VISITORS UNDERSTAND DANCE STUDIOS AT A GLANCE? — SAY MORE WITH CLARITY. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0622",
+      "prompt_sha256": "d5ec1f1526ce7567b5f6051ba44dab61fe49e18a4d477c465d47a6a59138c8e7",
+      "treatment": "cinematic-orbit",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
