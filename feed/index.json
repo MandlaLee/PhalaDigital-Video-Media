@@ -3474,6 +3474,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0252",
+      "filename": "PVF-0252_pd-0140.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0252_pd-0140.mp4",
+      "generated_at": "2026-12-08T04:04:17.813799+02:00",
+      "caption": "GIVE CATERING BRANDS A CLEAR ONLINE DESTINATION. — GIVE IT ONE GOOD LINK. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0140",
+      "prompt_sha256": "c877d9c4f3799380ffa846c0c0a8be50f82456155bf6d44ded46510ea6b508a4",
+      "treatment": "motion-collage",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
