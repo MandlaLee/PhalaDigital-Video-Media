@@ -3699,6 +3699,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0267",
+      "filename": "PVF-0267_pd-0695.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0267_pd-0695.mp4",
+      "generated_at": "2026-12-09T00:03:04.342283+02:00",
+      "caption": "FROM AN IDEA FOR FURNITURE MAKERS TO A CLEAR SCREEN. — GIVE THE IDEA A SHAPE. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0695",
+      "prompt_sha256": "dee89a77841fe262f0f094e502eec98de296529a3c1a510223ef4c2ad4fa6a8a",
+      "treatment": "luminous-glass",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
