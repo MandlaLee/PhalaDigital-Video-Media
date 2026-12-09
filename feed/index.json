@@ -3744,6 +3744,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0270",
+      "filename": "PVF-0270_pd-0806.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0270_pd-0806.mp4",
+      "generated_at": "2026-12-09T03:02:46.001613+02:00",
+      "caption": "A POST IS NOT A HOME FOR APP FOUNDERS. — BUILD BEYOND THE FEED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0806",
+      "prompt_sha256": "b40ea96709700d91766dc53b22d4e1b4b47fac00d0a98548659e5f151581a2ef",
+      "treatment": "bauhaus-shapes",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
