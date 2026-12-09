@@ -3969,6 +3969,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0286",
+      "filename": "PVF-0286_pd-0398.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0286_pd-0398.mp4",
+      "generated_at": "2026-12-10T01:02:47.408248+02:00",
+      "caption": "MAKE PHOTOGRAPHERS LOOK LIKE ONE BRAND. — MAKE THE LOOK CONSISTENT. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0398",
+      "prompt_sha256": "b03519bb3dacdd138160fcf4b5d599a5759fcece512efd1654517cb1f7b7d314",
+      "treatment": "comic-panels",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
