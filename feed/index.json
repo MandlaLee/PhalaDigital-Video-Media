@@ -3954,6 +3954,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0285",
+      "filename": "PVF-0285_pd-0361.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0285_pd-0361.mp4",
+      "generated_at": "2026-12-10T00:02:59.143606+02:00",
+      "caption": "GARDEN SERVICES — TELL THE FULL STORY. — TELL THE FULL STORY. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0361",
+      "prompt_sha256": "6cd12d425c355cd8f96cd786d6a7e735bbff09dc6c344dbc44cb7f5a7ef284f6",
+      "treatment": "swiss-grid",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
