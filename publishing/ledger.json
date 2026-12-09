@@ -1066,7 +1066,7 @@
     {
       "video_id": "PVF-0093",
       "prompt_id": "PD-0257",
-      "prompt_sha256": "<sha256 from verified feed>",
+      "prompt_sha256": "3b3f6062cc0441b9e324ae027091bc4bc7dfb93dcdbe0bece1b153c5c1ec2449",
       "metricool_post_id": "461115148",
       "scheduled_for": "2026-12-09T18:35:00+02:00",
       "providers": [
