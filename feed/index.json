@@ -3864,6 +3864,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0279",
+      "filename": "PVF-0279_pd-0139.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0279_pd-0139.mp4",
+      "generated_at": "2026-12-09T16:04:05.366008+02:00",
+      "caption": "WHY SHOULD CATERING BRANDS LOOK ORDINARY ONLINE? — BUILD THE FIRST IMPRESSION. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0139",
+      "prompt_sha256": "1a997dff366e6619e9338a4170a25a37724b508c1b2d962e3b965b439ad42209",
+      "treatment": "quiet-luxury",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
