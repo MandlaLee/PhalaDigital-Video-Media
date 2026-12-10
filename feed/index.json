@@ -4074,6 +4074,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0295",
+      "filename": "PVF-0295_pd-0731.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0295_pd-0731.mp4",
+      "generated_at": "2026-12-10T14:02:45.987649+02:00",
+      "caption": "MAKE IT EASIER TO REACH BEAUTY PRODUCT BRANDS. — MAKE THE NEXT STEP CLEAR. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0731",
+      "prompt_sha256": "100d70550188d2fa2d207ada576133cefc9530eb4f717a7c6cb2e2c527fcd0b2",
+      "treatment": "isometric-tiles",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
