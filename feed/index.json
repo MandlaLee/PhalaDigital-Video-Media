@@ -4134,6 +4134,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0299",
+      "filename": "PVF-0299_pd-0879.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0299_pd-0879.mp4",
+      "generated_at": "2026-12-10T18:05:24.237861+02:00",
+      "caption": "DELIVERY APP FOUNDERS — LET YOUR WEBSITE DO THE TALKING. — LET YOUR WEBSITE DO THE TALKING. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0879",
+      "prompt_sha256": "10ef0fc356f1b8c2973339449347a68fbada9ba53f46cd6a562fe2b3272fed1d",
+      "treatment": "quiet-luxury",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
