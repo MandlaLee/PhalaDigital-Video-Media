@@ -4344,6 +4344,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0316",
+      "filename": "PVF-0316_pd-0508.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0316_pd-0508.mp4",
+      "generated_at": "2026-12-11T15:02:55.557555+02:00",
+      "caption": "MAKE IT EASIER TO REACH TUTORS. — MAKE THE NEXT STEP CLEAR. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0508",
+      "prompt_sha256": "01abbe6c767769813006d29ce12b745d5ec7cfc283bdf940c7e57fef7a542c75",
+      "treatment": "midnight-neon",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
