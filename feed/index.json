@@ -4239,6 +4239,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0306",
+      "filename": "PVF-0306_pd-0138.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0306_pd-0138.mp4",
+      "generated_at": "2026-12-11T02:03:33.302404+02:00",
+      "caption": "CATERING BRANDS — LET YOUR WEBSITE DO THE TALKING. — LET YOUR WEBSITE DO THE TALKING. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0138",
+      "prompt_sha256": "9242f0f9b8c04d352bb0e88c547044f0371b59fe1aac6efb034ee8e75d80f05b",
+      "treatment": "comic-panels",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
