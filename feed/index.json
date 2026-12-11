@@ -4284,6 +4284,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0312",
+      "filename": "PVF-0312_pd-0360.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0312_pd-0360.mp4",
+      "generated_at": "2026-12-11T11:03:14.502130+02:00",
+      "caption": "CAN VISITORS UNDERSTAND CLEANING SERVICES AT A GLANCE? — SAY MORE WITH CLARITY. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0360",
+      "prompt_sha256": "f448cefb0741939faa13f5a5b5e6a53380b2c3a370ab245af931200392eb63fd",
+      "treatment": "motion-collage",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
