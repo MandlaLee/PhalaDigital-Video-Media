@@ -4359,6 +4359,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0317",
+      "filename": "PVF-0317_pd-0545.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0317_pd-0545.mp4",
+      "generated_at": "2026-12-11T16:03:18.148324+02:00",
+      "caption": "ACCOUNTING FIRMS — DESIGN THE NEXT CLICK. — DESIGN THE NEXT CLICK. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0545",
+      "prompt_sha256": "9f7a68edca3014fc5d84e7d99aac9b79317fe3038ca50ce979f2747794cce053",
+      "treatment": "mobile-pov",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
