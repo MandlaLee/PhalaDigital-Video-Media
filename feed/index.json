@@ -4704,6 +4704,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0345",
+      "filename": "PVF-0345_pd-0581.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0345_pd-0581.mp4",
+      "generated_at": "2026-12-13T01:03:07.611176+02:00",
+      "caption": "HEALTH PRACTICES — DESIGN FOR THE PHONE. — DESIGN FOR THE PHONE. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0581",
+      "prompt_sha256": "dfdbb5f8de763c112d1263817fcee4148cbbdfc892ad778e16f7ba5e5e3fe728",
+      "treatment": "swiss-grid",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
