@@ -4584,6 +4584,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0334",
+      "filename": "PVF-0334_pd-0174.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0334_pd-0174.mp4",
+      "generated_at": "2026-12-12T14:02:24.553754+02:00",
+      "caption": "TOUR GUIDES — MAKE IT FEEL ORGANISED. — MAKE IT FEEL ORGANISED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0174",
+      "prompt_sha256": "b37f8888304b637754780e0fb0232717a727fcff8658884b550ccc20ae74fe38",
+      "treatment": "street-poster",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
