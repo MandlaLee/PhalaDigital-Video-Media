@@ -5004,6 +5004,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0369",
+      "filename": "PVF-0369_pd-0469.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0369_pd-0469.mp4",
+      "generated_at": "2026-12-14T16:02:40.084657+02:00",
+      "caption": "CHURCH COMMUNITIES — MAKE IT FEEL ORGANISED. — MAKE IT FEEL ORGANISED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0469",
+      "prompt_sha256": "24bd66fa1e6cf89258dd535623774966534cc1daf46789d0dd2cbd251d8731a7",
+      "treatment": "paper-cut",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
