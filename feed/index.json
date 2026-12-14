@@ -5109,6 +5109,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0376",
+      "filename": "PVF-0376_pd-0728.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0376_pd-0728.mp4",
+      "generated_at": "2026-12-14T23:05:08.466902+02:00",
+      "caption": "BEAUTY PRODUCT BRANDS — LET YOUR WEBSITE DO THE TALKING. — LET YOUR WEBSITE DO THE TALKING. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0728",
+      "prompt_sha256": "b93a3d7af8162659d11d1ec82a18fcab65e2a078971cbf6054f60556ef3ae631",
+      "treatment": "midnight-neon",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
