@@ -5439,6 +5439,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0399",
+      "filename": "PVF-0399_pd-0579.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0399_pd-0579.mp4",
+      "generated_at": "2026-12-16T00:05:17.426442+02:00",
+      "caption": "LEGAL CONSULTANTS — BUILD A FULLER PRESENCE. — BUILD A FULLER PRESENCE. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0579",
+      "prompt_sha256": "9d28ebe5ee7e6d643800edb83c4e17c87e5d6288ce7d72ddcf1d2f9b2bb95611",
+      "treatment": "quiet-luxury",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
