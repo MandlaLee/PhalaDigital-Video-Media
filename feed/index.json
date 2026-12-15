@@ -5334,6 +5334,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0391",
+      "filename": "PVF-0391_pd-0283.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0391_pd-0283.mp4",
+      "generated_at": "2026-12-15T14:03:35.845014+02:00",
+      "caption": "WHY SHOULD MECHANICS LOOK ORDINARY ONLINE? — BUILD THE FIRST IMPRESSION. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0283",
+      "prompt_sha256": "70dde461379681a5cb095896c03dffb8b8cf5283cfe2add3a6f7a26ee5dbcf76",
+      "treatment": "brutalist-type",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
