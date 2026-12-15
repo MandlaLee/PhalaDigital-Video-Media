@@ -5244,6 +5244,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0385",
+      "filename": "PVF-0385_pd-0061.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0385_pd-0061.mp4",
+      "generated_at": "2026-12-15T08:02:49.857100+02:00",
+      "caption": "GIVE MAKEUP ARTISTS A CLEAR ONLINE DESTINATION. — GIVE IT ONE GOOD LINK. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0061",
+      "prompt_sha256": "cb68cfa4a2493b1fa379a88cab8e39a6bbe72def04ac784fa58d835fdeaf5688",
+      "treatment": "swiss-grid",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
