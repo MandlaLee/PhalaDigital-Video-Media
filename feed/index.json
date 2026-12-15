@@ -5184,6 +5184,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0381",
+      "filename": "PVF-0381_pd-0913.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0381_pd-0913.mp4",
+      "generated_at": "2026-12-15T04:02:43.091059+02:00",
+      "caption": "WHAT COULD YOUR LOCAL SERVICE APPS LOOK LIKE ONLINE? — SEE THE POSSIBILITIES. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0913",
+      "prompt_sha256": "33bd72837cb547b03f55d3e0103c1d2ee76b7155098d49ef0dc58acedf9e7345",
+      "treatment": "magazine-fold",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
