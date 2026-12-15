@@ -5229,6 +5229,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0384",
+      "filename": "PVF-0384_pd-0024.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0384_pd-0024.mp4",
+      "generated_at": "2026-12-15T07:02:32.441871+02:00",
+      "caption": "MAKE BARBERSHOPS LOOK LIKE ONE BRAND. — MAKE THE LOOK CONSISTENT. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0024",
+      "prompt_sha256": "5d5c1c2bf309261397ffc92e4b1eae16dc81c59fcc40e78d50e589c0afabf41d",
+      "treatment": "cream-editorial",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
