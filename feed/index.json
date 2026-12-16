@@ -5604,6 +5604,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0411",
+      "filename": "PVF-0411_pd-0023.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0411_pd-0023.mp4",
+      "generated_at": "2026-12-16T14:03:20.533906+02:00",
+      "caption": "BARBERSHOPS — MAKE IT FEEL ORGANISED. — MAKE IT FEEL ORGANISED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0023",
+      "prompt_sha256": "ae5634521bc69db0282e66e17c06b605d21aed788c24ecb0fca1ade7e5f878c9",
+      "treatment": "brutalist-type",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
