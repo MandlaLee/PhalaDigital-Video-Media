@@ -5799,6 +5799,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0425",
+      "filename": "PVF-0425_pd-0541.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0425_pd-0541.mp4",
+      "generated_at": "2026-12-17T04:03:12.718957+02:00",
+      "caption": "ACCOUNTING FIRMS — MAKE IT FEEL ORGANISED. — MAKE IT FEEL ORGANISED. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0541",
+      "prompt_sha256": "8cc9dd6586a85e07a5af4159abcacc4b0dce79b765cfa1c8fdcaafb924e13d03",
+      "treatment": "swiss-grid",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
