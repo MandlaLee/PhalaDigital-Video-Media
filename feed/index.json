@@ -5844,6 +5844,21 @@
       "creative_quality_approved": true,
       "approval_method": "automatic-qa-v1",
       "auto_qa_checks_passed": true
+    },
+    {
+      "video_id": "PVF-0428",
+      "filename": "PVF-0428_pd-0652.mp4",
+      "media_url": "https://github.com/MandlaLee/PhalaDigital-Video-Media/releases/download/phala-video-2026-12/PVF-0428_pd-0652.mp4",
+      "generated_at": "2026-12-17T07:03:12.480086+02:00",
+      "caption": "HELP PEOPLE EXPLORE THE FARM. — MAKE EXPLORING SIMPLE. Phala Digital builds websites, branding and apps. WhatsApp 065 852 4272. #PhalaDigital #WebDesign #SmallBusinessSA",
+      "verified": true,
+      "prompt_id": "PD-0652",
+      "prompt_sha256": "cc4454ff1b2d90a2248282a386836eb51c4a54418b69c04394588785df784f14",
+      "treatment": "retro-future",
+      "creative_engine": "v2",
+      "creative_quality_approved": true,
+      "approval_method": "automatic-qa-v1",
+      "auto_qa_checks_passed": true
     }
   ]
 }
